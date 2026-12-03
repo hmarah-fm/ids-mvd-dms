@@ -1,12 +1,12 @@
 [submodule "launchers/digital-thread"]
 	path = launchers/digital-thread
-	url = https://github.com/Flanders-Make-vzw/digital-thread.git
+	url = https://github.com/hmarah-fm/digital-thread.git
 [submodule "extensions/edc-rdf"]
 	path = extensions/edc-rdf
-	url = https://github.com/Flanders-Make-vzw/edc-rdf.git
+	url = https://github.com/hmarah-fm/edc-rdf.git
 [submodule "launchers/standalone-federated-catalog"]
 	path = launchers/standalone-federated-catalog
-	url = https://github.com/Flanders-Make-vzw/standalone-federated-catalog.git
+	url = https://github.com/hmarah-fm/standalone-federated-catalog.git
 [submodule "central-kg"]
 	path = central-kg
 	url = https://github.com/hmarah-fm/central-kg.git
